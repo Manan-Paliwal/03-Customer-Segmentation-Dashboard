@@ -1,132 +1,73 @@
-# Capstone Project 3: Customer Segmentation Dashboard
+# Customer Segmentation with K-Means
+
+A practical unsupervised-learning project that groups customers into distinct segments using spending and income behavior.
 
 ## Objective
 
-Build a customer segmentation model using K-Means Clustering to group customers with similar purchasing behavior.
-
----
-
-## Business Problem
-
-Businesses have customers with different spending habits.
-
-Customer segmentation helps identify customer groups for targeted marketing, personalized offers, and improved customer engagement.
-
----
+Use **K-Means clustering** to identify meaningful customer groups that can support targeted marketing and customer-strategy decisions.
 
 ## Dataset
 
 **Mall Customers Dataset**
 
-* Records: 200
-* Features:
+| Attribute | Value |
+|---|---:|
+| Records | 200 |
+| Core Features | Age, Annual Income, Spending Score |
+| Learning Type | Unsupervised |
+| Selected Clusters | 5 |
 
-  * Customer ID
-  * Gender
-  * Age
-  * Annual Income (k$)
-  * Spending Score (1–100)
+## Workflow
 
----
+1. Load and inspect the dataset
+2. Explore customer distributions
+3. Select segmentation features
+4. Use the Elbow Method to examine cluster count
+5. Train K-Means
+6. Visualize the resulting customer groups
+7. Interpret segments from a business perspective
 
-## Project Workflow
+## Techniques Used
 
-1. Data Collection
-2. Exploratory Data Analysis
-3. Feature Selection
-4. Elbow Method
-5. K-Means Clustering
-6. Cluster Visualization
-7. Business Insights
+- Exploratory data analysis
+- K-Means clustering
+- Elbow Method
+- Cluster visualization
+- Customer segmentation
 
----
+## Business Use
 
-## Exploratory Data Analysis
+Customer segmentation can help teams:
 
-Visualized:
+- Identify high-value customer groups
+- Design more relevant promotions
+- Personalize communication
+- Compare customer behavior across segments
+- Prioritize marketing strategies
 
-* Age Distribution
-* Annual Income Distribution
-* Spending Score Distribution
-* Income vs Spending Score
+## Tech Stack
 
----
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
 
-## Machine Learning Model
+## Limitations
 
-**K-Means Clustering**
-
-* Number of Clusters: **5**
-
----
-
-## Business Insights
-
-The model identified five customer segments.
-
-These segments can help businesses:
-
-* Target premium customers
-* Design personalized promotions
-* Improve customer retention
-* Increase marketing effectiveness
-
----
-
-## Skills Demonstrated
-
-* Exploratory Data Analysis
-* K-Means Clustering
-* Elbow Method
-* Customer Segmentation
-* Business Analysis
-* Data Visualization
-
----
-
-## Technologies Used
-
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Scikit-learn
-* Jupyter Notebook
-
----
-
-## Project Structure
-
-```text
-03-Customer-Segmentation-Dashboard/
-
-├── data/
-├── images/
-├── notebooks/
-├── outputs/
-├── reports/
-├── README.md
-├── LICENSE
-├── requirements.txt
-└── .gitignore
-```
-
----
+The dataset is small and the segmentation is based on a limited set of customer attributes. The clusters should therefore be treated as an analytical exercise rather than production customer personas.
 
 ## Future Improvements
 
-* Try DBSCAN and Hierarchical Clustering
-* Add PCA visualization
-* Build an interactive dashboard
-* Deploy as a business analytics application
+- Compare K-Means with DBSCAN and hierarchical clustering
+- Use PCA for dimensionality-reduction visualization
+- Evaluate cluster stability
+- Build interpretable customer personas
+- Add an interactive dashboard
 
 ---
 
-## Author
-
-**Manan Paliwal**
-
-AI & Machine Learning Student
-
-Birla Institute of Technology, Mesra
+**Author:** Manan Paliwal  
+B.Tech Computer Science Engineering — Artificial Intelligence & Machine Learning
